@@ -1,0 +1,49 @@
+.jjj{
+    height: 500px;
+    width: 500px;
+    background-color: yellow;
+    position: relative;
+    left: 500px;
+    justify-content: space-around;
+    display: flex;
+}
+
+.hhh{
+    height: 100px;
+    width: 100px;
+    background-color: red;
+    position: relative;
+    left: 550px;
+    bottom: 620px;
+    border-radius: 50px;
+    margin: 20px;
+}
+
+.ccc{
+    height: 100px;
+    width: 100px;
+    background-color: red;
+    position: relative;
+    left: 800px;
+    bottom: 500px;
+    border-radius: 50px;
+    margin: 20px;
+}
+
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.kkk{
+    bottom: 0px;
+    position: relative;
+    height: 100px;
+    background-color: red;
+    width: 400px;
+    position: relative;
+    left: 550px;
+    bottom: 500px;
+}

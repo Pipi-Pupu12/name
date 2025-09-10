@@ -1,0 +1,52 @@
+body{
+    background-color: brown;
+}
+
+.ttt{
+    background-color: brown;
+    height: 600px;
+    width: 950px;
+    border: 7px black solid;
+    position: relative;
+    left: 100px;
+}
+
+.hhh{
+    background-color: red;
+    height: 150px;
+    width: 200px;
+    border: 7px black solid;
+    position: relative;
+    left: 200px;
+    bottom: 550px;
+}
+
+.jjj{
+    background-color: green;
+    height: 300px;
+    width: 500px;
+    border: 7px black solid;
+    position: relative;
+    left: 480px;
+    bottom: 710px;
+}
+
+.ooo{
+    background-color: blue;
+    height: 300px;
+    width: 200px;
+    border: 7px black solid;
+    position: relative;
+    left: 200px;
+    bottom: 840px;
+}
+
+.yyy{
+    background-color: yellow;
+    height: 150px;
+    width: 500px;
+    border: 7px black solid;
+    position: relative;
+    left: 480px;
+    bottom: 1000px;
+}

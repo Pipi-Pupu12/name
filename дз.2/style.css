@@ -1,0 +1,42 @@
+.aaa {
+    width: 480px;
+    height: 500px;
+    background-color: gold;
+    margin: 20px;
+    display: inline-block;
+    margin-left: 20px;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+user agent stylesheet
+div {
+    display: block;
+    unicode-bidi: isolate;
+}
+
+h1 {
+    color: red;
+    margin-bottom: 50px;
+    text-align: center;
+    margin-top: 20px;
+    display: inline block;
+}
+
+img{
+    background: 20px;
+    background-color: yellow;
+    height: 400px;
+    width: 450px;
+    margin-left: 15px;
+    margin-top: 20px;
+}
+
+
+.ooo {
+    text-align: left;
+    margin-left: 20px;
+}

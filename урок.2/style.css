@@ -1,0 +1,54 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+h1{
+    color: White;
+    background-color: brown;
+    text-align: center;
+    
+}
+
+body{
+    background-color: dimgray;
+}
+
+p{
+    color: antiquewhite;
+    
+}
+
+.n1 {
+    color: white;
+}
+
+span{
+    color: green;
+}
+
+div{
+    
+    width: 200px;
+    height: 200px;
+    background-color: aqua;
+    border: 2px solid blue;
+    /* border-left: 20px solid black; */
+    margin: 100px;
+    margin-left: 530px;
+
+}
+
+p{
+    color: rebeccapurple;
+}
+
+img{
+    width: 200px;
+    height: 200px;
+    border-top-left-radius: 0px;
+    border-radius: 50%;
+ 
+}

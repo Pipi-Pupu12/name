@@ -1,0 +1,23 @@
+body{
+    background-color: yellowgreen;
+}
+
+.aaa{
+    height: 400px;
+    width: 400px;
+    position: relative;
+    background-color: orange;
+    border-radius: 50%;
+    left: 500px;
+    top: 200px;
+}
+
+.bbb{
+    height: 200px;
+    width: 200px;
+    position: relative;
+    background-color: black;
+    border-radius: 50%;
+    left: 100px;
+    top: 100px;
+}

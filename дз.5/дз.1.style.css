@@ -1,0 +1,25 @@
+.blue-mid {
+	background-color: blue;
+	top: 250px;
+	left: 250px;
+    position: absolute;
+    width: 500px;
+    height: 500px;
+}
+
+.red-bottom {
+	background-color: red;
+    position: absolute;
+    width: 500px;
+    height: 500px;
+}
+
+.green-up {
+	background-color: green;
+	top: 125px;
+	left: 125px;
+    position: absolute;
+    width: 500px;
+    height: 500px;
+}
+		

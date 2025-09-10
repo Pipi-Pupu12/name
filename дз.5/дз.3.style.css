@@ -1,0 +1,36 @@
+body {
+  background-color: #b7e1e1; /* Цвет фона */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  position: relative;
+  width: 200px;
+  height: 200px;
+}
+
+.sloi {
+  position: absolute;
+  width: 150px;
+  height: 100px;
+  transform: rotateX(55deg) rotateZ(45deg); 
+}
+
+.white-up {
+  background-color: #ffffff;
+  z-index: 3;
+}
+
+.cyan-mid {
+  background-color: #3dc6d1;
+  top: 50px;
+  z-index: 2;
+}
+
+.darkblue-bottom {
+  background-color: #1d3f8f;
+  top: 100px;
+  z-index: 1;
+}

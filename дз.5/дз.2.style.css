@@ -1,0 +1,99 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+h1 {
+    text-align: center;
+    margin: 20px;
+    font-size: 48px;
+}
+
+.buttons {
+    width: 90%;
+    background-color: black;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.cursor {
+    margin: 10px;
+    width: 150px;
+    height: 50px;
+    background-color: darkred;
+    color: white;
+    border: 1px solid red;
+    border-radius: 50px;
+}
+
+.cursor:hover {
+    background-color: white;
+    color: black;
+    transition: .5s;
+}
+
+.cursor.default {
+    cursor: default;
+}
+
+.cursor.crosshair {
+    cursor: crosshair;
+}
+
+.cursor.help {
+    cursor: help;
+}
+
+.cursor.move {
+    cursor: move;
+}
+
+.cursor.pointer {
+    cursor: pointer;
+}
+
+.cursor.progress {
+    cursor: progress;
+}
+
+.cursor.text {
+    cursor: text;
+}
+
+.cursor.wait {
+    cursor: wait;
+}
+
+.cursor.n-resize {
+    cursor: n-resize;
+}
+
+.cursor.ne-resize {
+    cursor: ne-resize;
+}
+
+.cursor.e-resize {
+    cursor: e-resize;
+}
+
+.cursor.se-resize {
+    cursor: se-resize;
+}
+
+.cursor.s-resize {
+    cursor: s-resize;
+}
+
+.sw-resize {
+    cursor: sw-resize;
+}
+
+.cursor.w-resize {
+    cursor: w-resize;
+}
+
+.cursor.nw-resize {
+    cursor: nw-resize;
+}
